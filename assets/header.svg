@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 230" width="854" height="230" role="img" aria-label="Junzhou (Thomas) Shang · B.Math (Hons) Applied Mathematics · Adelaide University">
+  <title>Junzhou (Thomas) Shang · B.Math (Hons) Applied Mathematics · Adelaide University</title>
+  <defs>
+    <!-- Hero base gradient matching jzshang.dev (Navy & Gold) -->
+    <linearGradient id="heroBase" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="3%" stop-color="#091426"/>
+      <stop offset="55%" stop-color="#001D40"/>
+      <stop offset="80%" stop-color="#092A4C"/>
+      <stop offset="100%" stop-color="#091426"/>
+    </linearGradient>
+
+    <!-- Atmospheric radial glows matching assets/style.css .hero -->
+    <radialGradient id="glowNavy" cx="20%" cy="52%" r="60%" fx="20%" fy="52%">
+      <stop offset="0%" stop-color="#003876" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#003876" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOcean" cx="83%" cy="19%" r="54%" fx="83%" fy="19%">
+      <stop offset="0%" stop-color="#2D6A9F" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#2D6A9F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="64%" cy="80%" r="48%" fx="64%" fy="80%">
+      <stop offset="0%" stop-color="#BA9D60" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#BA9D60" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Trailing wave gradients -->
+    <linearGradient id="waveMidGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#003876"/>
+      <stop offset="55%" stop-color="#2D6A9F"/>
+      <stop offset="100%" stop-color="#003876"/>
+    </linearGradient>
+    <linearGradient id="waveBackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D6A9F"/>
+      <stop offset="55%" stop-color="#003876"/>
+      <stop offset="100%" stop-color="#C4A661"/>
+    </linearGradient>
+
+    <!-- Subtle gold hairline gradients flanking the diamond emblem -->
+    <linearGradient id="ruleLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4A661" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#C4A661" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="ruleRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4A661" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C4A661" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Front waving clip path -->
+    <clipPath id="heroWaveClip">
+      <path d="M0 0 L0 184 Q213.5 212 427 186 T854 196 L854 0 Z">
+        <animate
+          attributeName="d"
+          dur="20s"
+          repeatCount="indefinite"
+          keyTimes="0;0.333;0.667;1"
+          calcMode="spline"
+          keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+          begin="0s"
+          values="
+            M0 0 L0 184 Q213.5 212 427 186 T854 196 L854 0 Z;
+            M0 0 L0 196 Q213.5 178 427 198 T854 182 L854 0 Z;
+            M0 0 L0 178 Q213.5 206 427 180 T854 196 L854 0 Z;
+            M0 0 L0 184 Q213.5 212 427 186 T854 196 L854 0 Z"
+        />
+      </path>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'DM Serif Display', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+      font-size: 44px;
+      font-weight: 400;
+      letter-spacing: 2.2px;
+      fill: #FFFFFF;
+      animation: twinkle 4.5s ease-in-out infinite;
+    }
+    .subtitle {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 16.5px;
+      font-weight: 400;
+      letter-spacing: 0.9px;
+      fill: #D5BA7A;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.88; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .title { animation: none; }
+    }
+  </style>
+
+  <!-- Back trailing wave -->
+  <path d="M0 0 L0 202 Q213.5 180 427 204 T854 214 L854 0 Z" fill="url(#waveBackGrad)" opacity="0.34">
+    <animate
+      attributeName="d"
+      dur="22s"
+      repeatCount="indefinite"
+      keyTimes="0;0.333;0.667;1"
+      calcMode="spline"
+      keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+      begin="-11s"
+      values="
+        M0 0 L0 202 Q213.5 180 427 204 T854 214 L854 0 Z;
+        M0 0 L0 212 Q213.5 224 427 194 T854 202 L854 0 Z;
+        M0 0 L0 198 Q213.5 190 427 212 T854 220 L854 0 Z;
+        M0 0 L0 202 Q213.5 180 427 204 T854 214 L854 0 Z"
+    />
+  </path>
+
+  <!-- Mid trailing wave -->
+  <path d="M0 0 L0 194 Q213.5 224 427 198 T854 188 L854 0 Z" fill="url(#waveMidGrad)" opacity="0.46">
+    <animate
+      attributeName="d"
+      dur="18s"
+      repeatCount="indefinite"
+      keyTimes="0;0.333;0.667;1"
+      calcMode="spline"
+      keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+      begin="-6s"
+      values="
+        M0 0 L0 194 Q213.5 224 427 198 T854 188 L854 0 Z;
+        M0 0 L0 204 Q213.5 184 427 208 T854 204 L854 0 Z;
+        M0 0 L0 190 Q213.5 216 427 190 T854 200 L854 0 Z;
+        M0 0 L0 194 Q213.5 224 427 198 T854 188 L854 0 Z"
+    />
+  </path>
+
+  <!-- Main Navy & Gold Hero Layer clipped to the front animated wave -->
+  <g clip-path="url(#heroWaveClip)">
+    <rect x="0" y="0" width="854" height="230" fill="url(#heroBase)"/>
+    <rect x="0" y="0" width="854" height="230" fill="url(#glowNavy)"/>
+    <rect x="0" y="0" width="854" height="230" fill="url(#glowOcean)"/>
+    <rect x="0" y="0" width="854" height="230" fill="url(#glowGold)"/>
+  </g>
+
+  <!-- Signature gold diamond emblem from jzshang.dev navbar -->
+  <g transform="translate(427, 34)">
+    <rect x="-72" y="-0.5" width="54" height="1" fill="url(#ruleLeft)"/>
+    <path d="M0 -8 L8 0 L0 8 L-8 0 Z" fill="none" stroke="#C4A661" stroke-width="1.35"/>
+    <path d="M0 -3 L3 0 L0 3 L-3 0 Z" fill="#C4A661" opacity="0.6"/>
+    <rect x="18" y="-0.5" width="54" height="1" fill="url(#ruleRight)"/>
+  </g>
+
+  <!-- Display Name -->
+  <text x="427" y="94" text-anchor="middle" class="title">Junzhou (Thomas) Shang</text>
+
+  <!-- Gold underline bar matching jzshang.dev h2::after -->
+  <rect x="402" y="116" width="50" height="2.5" rx="1.25" fill="#C4A661" opacity="0.92"/>
+
+  <!-- Academic Subtitle in Hero Gold -->
+  <text x="427" y="148" text-anchor="middle" class="subtitle">B.Math (Hons) Applied Mathematics · Adelaide University</text>
+</svg>
